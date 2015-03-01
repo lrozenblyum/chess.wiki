@@ -8,5 +8,5 @@ The current chess architecture looks as following:
 
 Current `Player` implementations:
 * `SimpleEnginePlayer` is just 2-mover for demo and manual testing.
-* First real power player will be `LegalMover`
+* First real power player is `LegalPlayer`
 * GUI-based Player (`WinboardPlayer`) is a player backed by some Winboard opponent. It's the integration place thanks to which I can avoid developing by own UI. It must be a careful implementation of Winboard protocol. 
