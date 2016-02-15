@@ -7,6 +7,6 @@ The current chess architecture looks as following:
 **Player**: interface with different implementations (potentially injectable) - this interface might be implemented by everybody
 
 Current `Player` implementations:
-* `SimpleEnginePlayer` is just 2-mover for demo and manual testing.
+* `SimplePlayer` is just 2-mover for demo and manual testing.
 * First real power player is `LegalPlayer`
 * GUI-based Player (`WinboardPlayer`) is a player backed by some Winboard opponent. It's the integration place thanks to which I can avoid developing by own UI. It must be a careful implementation of Winboard protocol. 
