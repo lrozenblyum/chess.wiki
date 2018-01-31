@@ -1,5 +1,3 @@
-Welcome to the chess wiki!
-
 The current chess architecture looks as following:
 
 **Engine**: 'Position' (including historical information like en passant); getting valid moves from squares; generating new positions.
