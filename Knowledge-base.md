@@ -1,6 +1,6 @@
 # Laws of chess
 ## [ 01.01.2018 - ]
-* [HTML](https://www.fide.com/fide/handbook.html?id=208&view=article): 
+* [HTML](https://www.fide.com/fide/handbook.html?id=208&view=article)
 * [PDF](http://rules.fide.com/images/stories/Laws_of_Chess_2018_-_EB_approved_-_clean_version.pdf)
 * [PDF: changelog edition](http://rules.fide.com/images/stories/Laws_of_Chess_2018_-_EB_approved_-_highlighted_correction_version.pdf)
 * [PDF: with UK arbiters comments](http://www.chessarbitersassociation.co.uk/Laws2018.pdf)
