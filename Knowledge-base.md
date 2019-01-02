@@ -28,4 +28,4 @@
 * [Forum](http://www.open-aurec.com/wbforum/viewtopic.php)
 
 # Chess programming
-* [Amazing Wiki](https://chessprogramming.wikispaces.com/)
+* [Wiki](https://www.chessprogramming.org)
