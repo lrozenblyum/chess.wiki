@@ -5,7 +5,7 @@
 * [PDF: changelog edition](http://rules.fide.com/images/stories/Laws_of_Chess_2018_-_EB_approved_-_highlighted_correction_version.pdf)
 * [PDF: with UK arbiters comments](http://www.chessarbitersassociation.co.uk/Laws2018.pdf)
 
-## [ 01.01.2017 - 31.12.2017 ]
+## [ 01.07.2017 - 31.12.2017 ]
 * [HTML](https://www.fide.com/fide/handbook.html?id=207&view=article)
 * [PDF](http://rules.fide.com/images/stories/Laws_of_Chess_2017_-_PB_approved_v4.pdf)
 * [PDF: changelog edition](http://rules.fide.com/images/stories/Laws_of_Chess_2017_-_table_of_changes_-_GA__PB.pdf)
