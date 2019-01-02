@@ -13,7 +13,7 @@
 ## [ 01.07.2014 - 30.06.2017 ]
 * [HTML](https://www.fide.com/fide/handbook.html?id=171&view=article)
 
-## [ - 30.06.2014 ]
+## [ 01.07.2009 - 30.06.2014 ]
 * [HTML](http://www.fide.com/fide/handbook.html?id=124&view=article)
 * [PDF](https://www.fide.com/FIDE/handbook/LawsOfChess.pdf)
 
