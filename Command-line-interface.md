@@ -26,7 +26,7 @@ white.depth, black.depth are supported only for Legal player (as per 0.4)
 | white.depth/black.depth | 2 | The player will think for 2 plies | 0.4+ |
 
 Limitations:
-1. You cannot pass Winboard in white and black parameters simultaneously.
+1. You cannot pass Winboard in white and black parameters simultaneously (the same is true for white.engine, black.engine).
 2. UCI player exists in 0.1+ but is not selectable through CLI
 3. Thinking for more than 2 plies is not supported (as per 0.4)
 
