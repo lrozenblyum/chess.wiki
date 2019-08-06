@@ -4,21 +4,34 @@ Command line parameters are passed as Java -D\<name\>=\<value\>
 | -------------- | ------- | -------------------|
 | white          | Player that will play for white | 0.1+ |
 | black          | Player that will play for black | 0.1+ |
+| white.depth    | Depth of thinking for white | 0.4+ |
+| black.depth    | Depth of thinking for black | 0.4+ |
+
+Limitations:
+white.depth, black.depth are supported only for Legal player (as per 0.4)
 
 
 | Parameter name (s)| Value  | Meaning | Versions |
 | ---------------   | ------ | ------- | -------------------|
-| white/black       | Legal  | Denormalized brain of legal player will play for the side | 0.1 - 0.3 |
+| white/black       | Legal  | Denormalized brain of Legal player will play for the side | 0.1 - 0.3 |
+| white/black       | Legal  | Normalized brain of Legal player will play for the side | 0.4+ |
 | white/black       | Simple | Simple player will play for the side | 0.1 |
 | white/black       | Simple | Simple brain of Legal player will play for the side | 0.2+ |
 | white/black       | Winboard  | Winboard player will play for the side | 0.1+ |
+| white.depth/black.depth | 1 | The player will think for 1 ply | 0.4+ |
+| white.depth/black.depth | 2 | The player will think for 2 plies | 0.4+ |
 
 Limitations:
-1. You cannot select Winboard for 2 sides.
-2. UCI player exists in 0.1, 0.2 but is not selectable through CLI
+1. You cannot pass Winboard in white and black parameters simultaneously.
+2. UCI player exists in 0.1+ but is not selectable through CLI
+3. Thinking for more than 2 plies is not supported (as per 0.4)
 
 | Parameter|  Default | Versions | 
 | -------- | -------- | -------- |
 | white | Winboard | 0.1+ |
 | black | Simple | 0.1 |
 | black | Legal | 0.2+ |
+| white.depth | 1 | 0.4+ |
+| black.depth | 1 | 0.4+ |
+
+NOTE: although internally white.depth, black.depth have default 1, the value suggested in *.bat for black.depth is 2 (as per 0.4).
