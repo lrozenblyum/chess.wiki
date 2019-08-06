@@ -2,8 +2,10 @@ Command line parameters are passed as Java -D\<name\>=\<value\>
 
 | Parameter name | Meaning | Versions |
 | -------------- | ------- | -------------------|
-| white          | Player that will play for white | 0.1+ |
-| black          | Player that will play for black | 0.1+ |
+| white          | Player that will play for white | 0.1 - 0.3 |
+| black          | Player that will play for black | 0.1 - 0.3 |
+| white.engine   | Player that will play for white | 0.4+ |
+| black.engine   | Player that will play for black | 0.4+ |
 | white.depth    | Depth of thinking for white | 0.4+ |
 | black.depth    | Depth of thinking for black | 0.4+ |
 
@@ -14,10 +16,12 @@ white.depth, black.depth are supported only for Legal player (as per 0.4)
 | Parameter name (s)| Value  | Meaning | Versions |
 | ---------------   | ------ | ------- | -------------------|
 | white/black       | Legal  | Denormalized brain of Legal player will play for the side | 0.1 - 0.3 |
-| white/black       | Legal  | Normalized brain of Legal player will play for the side | 0.4+ |
+| white.engine/black.engine       | Legal  | Normalized brain of Legal player will play for the side | 0.4+ |
 | white/black       | Simple | Simple player will play for the side | 0.1 |
-| white/black       | Simple | Simple brain of Legal player will play for the side | 0.2+ |
-| white/black       | Winboard  | Winboard player will play for the side | 0.1+ |
+| white/black       | Simple | Simple brain of Legal player will play for the side | 0.2-0.3 |
+| white.engine/black.engine       | Simple | Simple brain of Legal player will play for the side | 0.4+ |
+| white/black       | Winboard  | Winboard player will play for the side | 0.1-0.3 |
+| white.engine/black.engine       | Winboard  | Winboard player will play for the side | 0.4+ |
 | white.depth/black.depth | 1 | The player will think for 1 ply | 0.4+ |
 | white.depth/black.depth | 2 | The player will think for 2 plies | 0.4+ |
 
@@ -28,9 +32,11 @@ Limitations:
 
 | Parameter|  Default | Versions | 
 | -------- | -------- | -------- |
-| white | Winboard | 0.1+ |
+| white | Winboard | 0.1-0.3 |
 | black | Simple | 0.1 |
-| black | Legal | 0.2+ |
+| black | Legal | 0.2-0.3 |
+| white.engine | Winboard | 0.4+ |
+| black.engine | Legal | 0.4+ |
 | white.depth | 1 | 0.4+ |
 | black.depth | 1 | 0.4+ |
 
