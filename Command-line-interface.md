@@ -20,6 +20,7 @@ white.depth, black.depth are supported only for brain.normalized (as per 0.5)
 | white.engine/black.engine       | Legal  | Normalized brain of Legal player will play for the side | 0.4 |
 | white.engine/black.engine       | brain.normalized | Normalized brain of Legal player will play for the side | 0.5+ |
 | white.engine/black.engine       | brain.denormalized | Denormalized brain of Legal player will play for the side | 0.5+ |
+| white.engine/black.engine       | brain.random | Random brain of Legal player will play for the side | 0.6+ |
 | white/black       | Simple | Simple player will play for the side | 0.1 |
 | white/black       | Simple | Simple brain of Legal player will play for the side | 0.2-0.3 |
 | white.engine/black.engine       | Simple | Simple brain of Legal player will play for the side | 0.4 |
