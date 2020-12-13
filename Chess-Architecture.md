@@ -15,5 +15,6 @@ Current `Player` implementations:
     - `DenormalizedBrain` was the brain selected by **default** till 0.3 inclusive;
     - `NormalizedBrain` puts extra constraint on Evaluators and is a **default** brain in 0.4. It supports depths 1 and 2 for thinking.
     - `SimpleBrain` is a 2-mover for demo and manual testing (migrated from `SimplePlayer`).
+    - `RandomBrain` is using random moving policy (since 0.6)
 * GUI-based Player (`WinboardPlayer`) is a player backed by some Winboard opponent. It's the integration place thanks to which I can avoid developing by own UI. It must be a careful implementation of Winboard protocol. 
 
